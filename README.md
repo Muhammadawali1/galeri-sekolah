@@ -45,13 +45,13 @@
 ### **Screenshot**
 
 #### Tampilan Galeri
-![Gallery](https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Galeri+Interaktif+dengan+Like+%26+Comment)
+![Gallery](https://raw.githubusercontent.com/Muhammadawali1/galeri-sekolah/main/public/foto/Gallery.png)
 
 #### Dashboard Analitik
-![Analytics](https://via.placeholder.com/800x400/10B981/FFFFFF?text=Dashboard+Analitik+Real-Time)
+![Analytics](https://raw.githubusercontent.com/Muhammadawali1/galeri-sekolah/main/public/foto/Analytics.png)
 
 #### PWA Mobile
-![Mobile](https://via.placeholder.com/400x800/8B5CF6/FFFFFF?text=Pengalaman+PWA+Mobile)
+![PWA](https://raw.githubusercontent.com/Muhammadawali1/galeri-sekolah/main/public/foto/Pwa.png)
 
 ---
 
