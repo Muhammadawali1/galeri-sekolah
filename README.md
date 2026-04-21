@@ -59,7 +59,7 @@
 
 ### **Fitur Inti**
 - **Sistem Galeri Interaktif** dengan fungsi like, comment, dan download
-- **Manajemen Pengguna Multi-Role** (Admin, Guru, Siswa)
+- **Manajemen Pengguna Multi-Role** (Admin, User, Guest)
 - **Progressive Web App** dengan kemampuan install dan offline
 - **Asisten AI Chatbot** untuk dukungan pengguna 24/7
 - **Dashboard Analitik Real-Time** dengan insight pengunjung
