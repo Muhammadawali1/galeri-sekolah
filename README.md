@@ -38,7 +38,7 @@
 ## Demo
 
 ### **Live Demo Video**
-[![Watch Demo Video](https://img.shields.io/badge/Watch%20Demo-Video-red?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/YOUR_DEMO_VIDEO_ID/view?usp=sharing)
+[![Watch Demo Video](https://img.shields.io/badge/Watch%20Demo-Video-red?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/drive/folders/10P9y0LiNrU8sXYv23nHS6wu3sY4rlkVV?usp=sharing)
 
 *Klik badge di atas untuk menonton video demo lengkap yang menampilkan semua fitur*
 
