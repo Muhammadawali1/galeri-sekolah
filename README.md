@@ -7,31 +7,31 @@
 
 <h1 align="center">Galeri Sekolah Digital</h1>
 <p align="center">
-  <strong>Modern Digital Gallery Platform for Educational Institutions</strong><br>
-  Built with Laravel 12, PWA Technology, and AI-Powered Features
+  <strong>Platform Galeri Digital Modern untuk Institusi Pendidikan</strong><br>
+  Dibangun dengan Laravel 12, Teknologi PWA, dan Fitur AI-Powered
 </p>
 
 <p align="center">
   <a href="#demo">Demo</a> |
-  <a href="#features">Features</a> |
-  <a href="#tech-stack">Tech Stack</a> |
-  <a href="#installation">Installation</a> |
-  <a href="#contact">Contact</a>
+  <a href="#fitur">Fitur</a> |
+  <a href="#teknologi">Teknologi</a> |
+  <a href="#instalasi">Instalasi</a> |
+  <a href="#kontak">Kontak</a>
 </p>
 
 ---
 
-## About This Project
+## Tentang Proyek Ini
 
-**Galeri Sekolah Digital** is a comprehensive web application designed specifically for educational institutions to manage, showcase, and archive their digital content. This platform demonstrates modern web development capabilities with enterprise-grade features including Progressive Web App (PWA) technology, AI-powered chatbot assistance, real-time analytics, and multi-role user management.
+**Galeri Sekolah Digital** adalah aplikasi web komprehensif yang dirancang khusus untuk institusi pendidikan dalam mengelola, menampilkan, dan mengarsipkan konten digital mereka. Platform ini mendemonstrasikan kemampuan pengembangan web modern dengan fitur enterprise-grade termasuk teknologi Progressive Web App (PWA), asisten chatbot AI, analitik real-time, dan sistem multi-role pengguna.
 
-### Key Highlights
-- **Enterprise-Ready Architecture** built on Laravel 12
-- **Progressive Web App** with offline capabilities
-- **AI Chatbot** for 24/7 user assistance
-- **Real-Time Analytics** dashboard for performance monitoring
-- **Multi-Role System** with granular permissions
-- **Responsive Design** optimized for all devices
+### Fitur Utama
+- **Arsitektur Enterprise-Ready** dibangun dengan Laravel 12
+- **Progressive Web App** dengan kemampuan offline
+- **AI Chatbot** untuk bantuan pengguna 24/7
+- **Dashboard Analitik Real-Time** untuk monitoring performa
+- **Sistem Multi-Role** dengan perizinan granular
+- **Desain Responsif** dioptimasi untuk semua perangkat
 
 ---
 
@@ -40,91 +40,91 @@
 ### **Live Demo Video**
 [![Watch Demo Video](https://img.shields.io/badge/Watch%20Demo-Video-red?style=for-the-badge&logo=youtube&logoColor=white)](https://drive.google.com/file/d/YOUR_DEMO_VIDEO_ID/view?usp=sharing)
 
-*Click the badge above to watch the full demo video showcasing all features*
+*Klik badge di atas untuk menonton video demo lengkap yang menampilkan semua fitur*
 
-### **Screenshots**
+### **Screenshot**
 
-#### Gallery View
-![Gallery](https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Interactive+Gallery+with+Like+%26+Comment)
+#### Tampilan Galeri
+![Gallery](https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Galeri+Interaktif+dengan+Like+%26+Comment)
 
-#### Analytics Dashboard
-![Analytics](https://via.placeholder.com/800x400/10B981/FFFFFF?text=Real-Time+Analytics+Dashboard)
+#### Dashboard Analitik
+![Analytics](https://via.placeholder.com/800x400/10B981/FFFFFF?text=Dashboard+Analitik+Real-Time)
 
-#### Mobile PWA
-![Mobile](https://via.placeholder.com/400x800/8B5CF6/FFFFFF?text=PWA+Mobile+Experience)
-
----
-
-## Features
-
-### **Core Features**
-- **Interactive Gallery System** with like, comment, and download functionality
-- **Multi-Role User Management** (Admin, Teacher, Student)
-- **Progressive Web App** with install and offline capabilities
-- **AI Chatbot Assistant** for 24/7 user support
-- **Real-Time Analytics** dashboard with visitor insights
-- **Responsive Design** optimized for mobile and desktop
-- **Dark Mode** support for better user experience
-
-### **Advanced Features**
-- **Content Management** for photos, teacher profiles, extracurricular activities
-- **School Information** system with announcements and updates
-- **Contact Management** with message handling
-- **File Upload** with optimized storage and delivery
-- **Search & Filter** functionality for easy content discovery
-- **Social Sharing** capabilities for content promotion
-
-### **Technical Features**
-- **RESTful API** architecture
-- **Database Migrations** with version control
-- **Authentication & Authorization** with Laravel Sanctum
-- **Caching System** for performance optimization
-- **Error Handling** and logging
-- **Security Features** (CSRF, XSS protection, input validation)
+#### PWA Mobile
+![Mobile](https://via.placeholder.com/400x800/8B5CF6/FFFFFF?text=Pengalaman+PWA+Mobile)
 
 ---
 
-## Tech Stack
+## Fitur
+
+### **Fitur Inti**
+- **Sistem Galeri Interaktif** dengan fungsi like, comment, dan download
+- **Manajemen Pengguna Multi-Role** (Admin, Guru, Siswa)
+- **Progressive Web App** dengan kemampuan install dan offline
+- **Asisten AI Chatbot** untuk dukungan pengguna 24/7
+- **Dashboard Analitik Real-Time** dengan insight pengunjung
+- **Desain Responsif** dioptimasi untuk mobile dan desktop
+- **Mode Gelap** untuk pengalaman pengguna yang lebih baik
+
+### **Fitur Lanjutan**
+- **Manajemen Konten** untuk foto, profil guru, kegiatan ekstrakurikuler
+- **Sistem Informasi Sekolah** dengan pengumuman dan update
+- **Manajemen Kontak** dengan penanganan pesan
+- **Upload File** dengan penyimpanan dan delivery yang dioptimasi
+- **Fungsi Pencarian & Filter** untuk penemuan konten yang mudah
+- **Kemampuan Berbagi Sosial** untuk promosi konten
+
+### **Fitur Teknis**
+- **Arsitektur RESTful API**
+- **Migrasi Database** dengan kontrol versi
+- **Autentikasi & Autorisasi** dengan Laravel Sanctum
+- **Sistem Caching** untuk optimasi performa
+- **Penanganan Error** dan logging
+- **Fitur Keamanan** (CSRF, XSS protection, validasi input)
+
+---
+
+## Teknologi
 
 ### **Backend**
 - **Framework**: Laravel 12.0
-- **Language**: PHP 8.2+
+- **Bahasa**: PHP 8.2+
 - **Database**: MySQL 8.0
-- **Authentication**: Laravel Sanctum
+- **Autentikasi**: Laravel Sanctum
 - **Package Management**: Composer
 - **Testing**: PHPUnit
 
 ### **Frontend**
 - **CSS Framework**: TailwindCSS 4.0
 - **Build Tool**: Vite 7.0.4
-- **JavaScript**: ES6+ with Axios
+- **JavaScript**: ES6+ dengan Axios
 - **PWA**: Laravel PWA Package
 - **Icons**: Font Awesome 6.4.0
 
-### **Development Tools**
+### **Alat Pengembangan**
 - **Environment**: Laravel Sail (Docker)
 - **Code Formatting**: Laravel Pint
 - **Log Management**: Laravel Pail
-- **Testing**: PHPUnit with Faker
+- **Testing**: PHPUnit dengan Faker
 - **Version Control**: Git
 
 ---
 
-## Installation
+## Instalasi
 
-### **Prerequisites**
-- PHP 8.2 or higher
+### **Prasyarat**
+- PHP 8.2 atau lebih tinggi
 - Composer
-- MySQL 8.0 or MariaDB
-- Node.js 18+ (for frontend assets)
+- MySQL 8.0 atau MariaDB
+- Node.js 18+ (untuk aset frontend)
 - Git
 
-### **Step-by-Step Installation**
+### **Instalasi Langkah-demi-Langkah**
 
-1. **Clone the repository**
+1. **Clone repository**
    ```bash
-   git clone https://github.com/yourusername/galeri-sekolah.git
-   cd galeri-sekolah
+   git clone https://github.com/usernamekamu/galeri-sekolah-digital.git
+   cd galeri-sekolah-digital
    ```
 
 2. **Install dependencies**
@@ -133,129 +133,129 @@
    npm install
    ```
 
-3. **Environment setup**
+3. **Setup environment**
    ```bash
    cp .env.example .env
    php artisan key:generate
    ```
 
-4. **Configure database**
+4. **Konfigurasi database**
    ```bash
-   # Edit .env file with your database credentials
+   # Edit file .env dengan kredensial database kamu
    DB_DATABASE=galeri_sekolah
    DB_USERNAME=root
    DB_PASSWORD=
    ```
 
-5. **Run migrations and seeders**
+5. **Jalankan migrasi dan seeder**
    ```bash
    php artisan migrate
    php artisan db:seed
    ```
 
-6. **Build frontend assets**
+6. **Build aset frontend**
    ```bash
    npm run build
    ```
 
-7. **Start the development server**
+7. **Start server development**
    ```bash
    php artisan serve
-   # Or use the development environment
+   # Atau gunakan environment development
    composer run dev
    ```
 
-### **Default Login Credentials**
+### **Kredensial Login Default**
 - **Admin**: `admin@example.com` / `password`
 - **User**: `user@example.com` / `password`
 
 ---
 
-## Project Structure
+## Struktur Proyek
 
 ```
 galeri-sekolah/
 |
 |--- app/
 |   |--- Http/Controllers/
-|   |   |--- Web/              # User-facing controllers
-|   |   |--- Admin/            # Admin controllers
-|   |   |--- Api/              # API endpoints
-|   |--- Models/               # Eloquent models
-|   |--- Services/             # Business logic
+|   |   |--- Web/              # Controllers untuk user
+|   |   |--- Admin/            # Controllers untuk admin
+|   |   |--- Api/              # Endpoints API
+|   |--- Models/               # Model Eloquent
+|   |--- Services/             # Logika bisnis
 |
 |--- resources/views/
-|   |--- layouts/             # Master templates
-|   |--- guest/               # Public pages
-|   |--- user/                # Authenticated user pages
-|   |--- admin/               # Admin dashboard
-|   |--- components/          # Reusable components
+|   |--- layouts/             # Template master
+|   |--- guest/               # Halaman publik
+|   |--- user/                # Halaman user terautentikasi
+|   |--- admin/               # Dashboard admin
+|   |--- components/          # Komponen reusable
 |
 |--- database/
-|   |--- migrations/          # Database schema
-|   |--- seeders/             # Sample data
+|   |--- migrations/          # Schema database
+|   |--- seeders/             # Data sampel
 |
 |--- public/
-|   |--- storage/             # Uploaded files
-|   |--- manifest.json        # PWA configuration
-|   |--- serviceworker.js     # PWA service worker
+|   |--- storage/             # File yang diupload
+|   |--- manifest.json        # Konfigurasi PWA
+|   |--- serviceworker.js     # Service worker PWA
 |
-|--- tests/                   # Test suites
+|--- tests/                   # Suite tes
 ```
 
 ---
 
-## API Documentation
+## Dokumentasi API
 
-### **Authentication Endpoints**
-- `POST /login` - User authentication
-- `POST /register` - User registration
-- `POST /logout` - User logout
+### **Endpoint Autentikasi**
+- `POST /login` - Autentikasi pengguna
+- `POST /register` - Registrasi pengguna
+- `POST /logout` - Logout pengguna
 
-### **Gallery Endpoints**
-- `GET /api/photos` - List all photos
-- `POST /api/photos` - Upload photo (admin only)
-- `POST /api/photos/{id}/like` - Like/unlike photo
-- `POST /api/photos/{id}/comment` - Add comment
+### **Endpoint Galeri**
+- `GET /api/photos` - Daftar semua foto
+- `POST /api/photos` - Upload foto (admin only)
+- `POST /api/photos/{id}/like` - Like/unlike foto
+- `POST /api/photos/{id}/comment` - Tambah komentar
 
-### **Analytics Endpoints**
-- `GET /api/analytics/visits` - Visitor statistics
-- `GET /api/analytics/popular` - Popular content
+### **Endpoint Analitik**
+- `GET /api/analytics/visits` - Statistik pengunjung
+- `GET /api/analytics/popular` - Konten populer
 - `GET /api/analytics/export` - Export data
 
 ---
 
-## Contributing
+## Kontribusi
 
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
+Kontribusi sangat welcome! Silakan submit Pull Request. Untuk perubahan besar, buka issue terlebih dahulu untuk diskusi.
 
-### **Development Guidelines**
-- Follow PSR-12 coding standards
-- Write tests for new features
-- Update documentation as needed
-- Use conventional commit messages
-
----
-
-## Performance & Security
-
-### **Performance Features**
-- **Caching Strategy** with Redis
-- **Image Optimization** and lazy loading
-- **Database Query Optimization**
-- **Asset Minification** and compression
-- **CDN Ready** architecture
-
-### **Security Features**
-- **CSRF Protection** on all forms
-- **XSS Prevention** with input sanitization
-- **SQL Injection Protection** with Eloquent ORM
-- **Rate Limiting** on API endpoints
-- **Secure File Upload** with validation
+### **Panduan Pengembangan**
+- Ikuti standar coding PSR-12
+- Tulis tes untuk fitur baru
+- Update dokumentasi sesuai kebutuhan
+- Gunakan conventional commit messages
 
 ---
 
-## Browser Support
+## Performa & Keamanan
+
+### **Fitur Performa**
+- **Strategi Caching** dengan Redis
+- **Optimasi Gambar** dan lazy loading
+- **Optimasi Query Database**
+- **Minifikasi Aset** dan kompresi
+- **Arsitektur CDN Ready**
+
+### **Fitur Keamanan**
+- **Proteksi CSRF** pada semua form
+- **Pencegahan XSS** dengan sanitasi input
+- **Proteksi SQL Injection** dengan Eloquent ORM
+- **Rate Limiting** pada endpoint API
+- **Upload File Aman** dengan validasi
+
+---
+
+## Dukungan Browser
 
 - **Chrome** 80+
 - **Firefox** 75+
@@ -265,44 +265,44 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ---
 
-## License
+## Lisensi
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Proyek ini dilisensikan under MIT License - lihat file [LICENSE](LICENSE) untuk detail.
 
 ---
 
-## Contact
+## Kontak
 
-### **Developer Information**
-- **Name**: Muhammad Raihan
+### **Informasi Developer**
+- **Nama**: Muhammad Raihan
 - **Email**: muhammadraihan9222@gmail.com
-- **Portfolio**: [GitHub Profile](https://github.com/yourusername)
+- **Portfolio**: [GitHub Profile](https://github.com/usernamekamu)
 
-### **Project Links**
+### **Link Proyek**
 - **Live Demo**: [Coming Soon]
-- **Documentation**: [Wiki](https://github.com/yourusername/galeri-sekolah/wiki)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/galeri-sekolah/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/galeri-sekolah/discussions)
+- **Dokumentasi**: [Wiki](https://github.com/usernamekamu/galeri-sekolah-digital/wiki)
+- **Issues**: [GitHub Issues](https://github.com/usernamekamu/galeri-sekolah-digital/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/usernamekamu/galeri-sekolah-digital/discussions)
 
-### **Connect With Me**
-- **LinkedIn**: [Your LinkedIn Profile]
-- **Twitter**: [@yourusername]
-- **Website**: [Your Personal Website]
+### **Hubungi Saya**
+- **LinkedIn**: [Profil LinkedIn Kamu]
+- **Twitter**: [@usernamekamu]
+- **Website**: [Website Pribadi Kamu]
 
 ---
 
-## Acknowledgments
+## Ucapan Terima Kasih
 
-- **Laravel Team** for the amazing framework
-- **TailwindCSS Team** for the utility-first CSS framework
-- **Open Source Community** for inspiration and support
+- **Tim Laravel** untuk framework yang amazing
+- **Tim TailwindCSS** untuk CSS framework utility-first
+- **Komunitas Open Source** untuk inspirasi dan dukungan
 
 ---
 
 <p align="center">
-  <strong>Thank you for checking out my project! If you find it helpful, please give it a star! </strong> 
+  <strong>Terima kasih telah melihat proyek saya! Jika kamu merasa ini membantu, silakan berikan bintang! </strong> 
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Made%20with%20%E2%99%A5%20by%20Muhammad%20Raihan-red?style=for-the-badge" alt="Made with love">
+  <img src="https://img.shields.io/badge/Dibuat%20dengan%20%E2%99%A5%20oleh%20Muhammad%20Raihan-red?style=for-the-badge" alt="Made with love">
 </p>
